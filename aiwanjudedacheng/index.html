@@ -1,0 +1,806 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>爱玩具的大成买卡册_卡册推荐评测_收藏册选购指南</title>
+<meta name="description" content="爱玩具的大成买卡册专栏，分享卡册挑选评测、收纳方案与卡牌收藏心得，帮助玩家找到合适的卡册与收藏册，让卡牌收纳更整洁省心。">
+<meta name="keywords" content="爱玩具的大成买卡册,卡册,收藏册,卡牌收纳,卡册推荐">
+<meta name="author" content="爱玩具的大成">
+<meta property="og:title" content="爱玩具的大成买卡册_卡册推荐评测_收藏册选购指南">
+<meta property="og:description" content="卡册怎么挑、收藏册怎么选、成套收纳如何规划，爱玩具的大成买卡册专栏一次讲清楚。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f5d8a;
+  --brand-dark:#1f4263;
+  --brand-light:#e7eff7;
+  --accent:#e08a3c;
+  --accent-soft:#fbeedd;
+  --ink:#1c2530;
+  --ink-soft:#4a5763;
+  --line:#d7e0ea;
+  --surface:#f5f8fc;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(31,66,99,.09);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:#ffffff;
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+::selection{background:var(--brand);color:#fff}
+.wrap{width:min(92%,var(--max));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:200}
+.skip:focus{left:1rem;top:1rem}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  font-size:1.22rem;font-weight:800;color:var(--brand-dark);
+  letter-spacing:.02em;display:flex;align-items:center;gap:.5rem;
+}
+.logo:hover{text-decoration:none}
+.logo .badge{
+  width:34px;height:34px;border-radius:9px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:1rem;
+}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--brand-light);border:1px solid var(--line);
+  color:var(--brand-dark);font-size:1rem;padding:.45rem .8rem;
+  border-radius:9px;cursor:pointer;font-weight:700;
+}
+.nav{display:flex;gap:.15rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.nav a{
+  display:block;padding:.5rem .78rem;border-radius:9px;
+  color:var(--ink-soft);font-size:.94rem;font-weight:600;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+.nav a.active{background:var(--brand);color:#fff}
+
+/* Hero */
+.hero{
+  background:
+    linear-gradient(120deg,rgba(31,66,99,.92),rgba(47,93,138,.86)),
+    url("https://images.unsplash.com/photo-1606503153255-59d8b8b82176?auto=format&fit=crop&w=1600&q=70") center/cover;
+  color:#fff;padding:4.2rem 0 3.6rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.6rem;align-items:center}
+.hero h1{font-size:clamp(1.9rem,4.2vw,3rem);line-height:1.28;margin:.4rem 0 1rem;font-weight:800}
+.hero p{font-size:1.04rem;color:#d9e6f4;margin:0 0 1.5rem;max-width:38em}
+.eyebrow{
+  display:inline-block;padding:.28rem .78rem;border-radius:999px;
+  background:rgba(224,138,60,.92);font-size:.8rem;font-weight:700;letter-spacing:.06em;
+}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:11px;font-weight:700;
+  border:1.5px solid transparent;cursor:pointer;font-size:.96rem;transition:.22s;
+}
+.btn-primary{background:var(--accent);color:#231607}
+.btn-primary:hover{background:#f0a052;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);text-decoration:none}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);
+  border-radius:var(--radius);padding:1.3rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:10px;margin-bottom:.9rem}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;text-align:center}
+.hero-stats strong{display:block;font-size:1.4rem;color:#ffd9ae}
+.hero-stats span{font-size:.8rem;color:#cfe0f0}
+
+/* Section base */
+section{padding:3.6rem 0}
+.section-alt{background:var(--surface);border-block:1px solid var(--line)}
+.sec-head{max-width:52rem;margin-bottom:2rem}
+.sec-head h2{font-size:clamp(1.5rem,3vw,2.05rem);margin:.3rem 0 .7rem;font-weight:800;color:var(--brand-dark)}
+.sec-head p{color:var(--ink-soft);margin:0}
+.kicker{font-size:.82rem;font-weight:800;letter-spacing:.12em;color:var(--accent);text-transform:uppercase}
+
+/* Why grid */
+.why-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.2rem}
+.why-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);transition:.25s;
+}
+.why-card:hover{transform:translateY(-5px);border-color:var(--brand)}
+.why-card h3{margin:.2rem 0 .55rem;font-size:1.08rem;color:var(--brand-dark)}
+.why-card p{margin:0;color:var(--ink-soft);font-size:.94rem}
+.why-icon{font-size:1.45rem}
+
+/* Filter & list */
+.toolbar{display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;margin-bottom:1.5rem}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .8rem;flex:1 1 260px;max-width:380px;
+}
+.search-box input{border:0;outline:0;font-size:.95rem;width:100%;background:transparent;color:var(--ink)}
+.tag-list{display:flex;gap:.45rem;flex-wrap:wrap;list-style:none;margin:0;padding:0}
+.tag{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.35rem .95rem;font-size:.88rem;cursor:pointer;
+  font-weight:600;transition:.2s;
+}
+.tag:hover{border-color:var(--brand);color:var(--brand-dark)}
+.tag.selected{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-hint{font-size:.86rem;color:var(--ink-soft);margin:0 0 1rem}
+
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(265px,1fr));gap:1.35rem}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:.25s;box-shadow:var(--shadow);
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 14px 34px rgba(31,66,99,.16)}
+.card-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--brand-light)}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:.5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.chip{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(31,66,99,.9);color:#fff;
+  font-size:.74rem;padding:.2rem .6rem;border-radius:999px;font-weight:700;
+}
+.card-body{padding:1.05rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.06rem;color:var(--brand-dark);line-height:1.45}
+.card-body p{margin:0;font-size:.92rem;color:var(--ink-soft);flex:1}
+.card-meta{display:flex;gap:.4rem;flex-wrap:wrap;margin-top:.1rem}
+.mini-tag{font-size:.74rem;background:var(--brand-light);color:var(--brand-dark);padding:.14rem .55rem;border-radius:6px;font-weight:600}
+.card-actions{display:flex;gap:.5rem;align-items:center;margin-top:.5rem;border-top:1px dashed var(--line);padding-top:.7rem}
+.like-btn,.fav-btn{
+  display:inline-flex;align-items:center;gap:.3rem;background:transparent;border:1px solid var(--line);
+  border-radius:8px;padding:.32rem .7rem;font-size:.83rem;color:var(--ink-soft);cursor:pointer;
+  font-weight:600;transition:.2s;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--accent);color:#9a5c1c}
+.like-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#9a5c1c}
+.fav-btn.faved{background:#e8f2ff;border-color:var(--brand);color:var(--brand-dark)}
+.empty-note{display:none;padding:1.6rem;text-align:center;color:var(--ink-soft);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* Guide steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.3rem;counter-reset:step}
+.step{background:#fff;border:1px solid var(--line);border-left:5px solid var(--brand);border-radius:var(--radius);padding:1.3rem}
+.step h3{margin:0 0 .5rem;font-size:1.05rem;color:var(--brand-dark);display:flex;align-items:center;gap:.5rem}
+.step h3::before{
+  counter-increment:step;content:counter(step);
+  width:1.65rem;height:1.65rem;border-radius:50%;background:var(--brand);color:#fff;
+  display:grid;place-items:center;font-size:.85rem;flex:0 0 auto;
+}
+.step p{margin:0;font-size:.93rem;color:var(--ink-soft)}
+
+/* Split feature */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.split h2{font-size:clamp(1.45rem,2.8vw,1.95rem);color:var(--brand-dark);margin:.3rem 0 .8rem}
+.split p{color:var(--ink-soft)}
+.check-list{list-style:none;margin:0;padding:0;display:grid;gap:.6rem}
+.check-list li{padding-left:1.7rem;position:relative;color:var(--ink-soft);font-size:.95rem}
+.check-list li::before{content:"✓";position:absolute;left:0;color:var(--accent);font-weight:800}
+
+/* FAQ */
+.faq{display:grid;gap:.75rem;max-width:60rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;cursor:pointer;
+  padding:1rem 1.15rem;font-size:1rem;font-weight:700;color:var(--brand-dark);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit;
+}
+.faq-q:hover{background:var(--brand-light)}
+.faq-q .arrow{transition:.25s;color:var(--accent);font-size:1.1rem}
+.faq-item.open .faq-q .arrow{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.15rem}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1.05rem}
+.faq-a p{margin:0;font-size:.93rem;color:var(--ink-soft)}
+
+/* Timeline (news) */
+.timeline{list-style:none;margin:0;padding:0 0 0 1.5rem;border-left:2px solid var(--line);display:grid;gap:1.4rem}
+.timeline li{position:relative;padding-left:.8rem}
+.timeline li::before{
+  content:"";position:absolute;left:-2.02rem;top:.45rem;width:.72rem;height:.72rem;
+  border-radius:50%;background:var(--accent);box-shadow:0 0 0 3px var(--accent-soft);
+}
+.timeline time{font-size:.8rem;font-weight:800;color:var(--brand);letter-spacing:.04em}
+.timeline h3{margin:.15rem 0 .3rem;font-size:1.02rem;color:var(--brand-dark)}
+.timeline p{margin:0;font-size:.92rem;color:var(--ink-soft)}
+
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand));
+  color:#fff;border-radius:var(--radius);padding:2.4rem;text-align:center;
+  box-shadow:var(--shadow);
+}
+.cta h2{margin:0 0 .7rem;font-size:clamp(1.4rem,3vw,1.9rem)}
+.cta p{margin:0 auto 1.4rem;max-width:44em;color:#d8e5f2}
+
+/* Footer */
+.site-footer{background:#16222f;color:#a9bccd;padding:3rem 0 1.6rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem;font-size:.92rem}
+.site-footer a{color:#a9bccd}
+.site-footer a:hover{color:#fff}
+.footer-about p{font-size:.92rem;margin:0 0 .8rem}
+.copyright{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  font-size:.84rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* Toast & top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,140%);
+  background:#1d3046;color:#fff;padding:.7rem 1.3rem;border-radius:10px;
+  font-size:.9rem;z-index:300;transition:transform .32s ease;box-shadow:0 8px 26px rgba(0,0,0,.28);
+}
+.toast.show{transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.15rem;
+  opacity:0;pointer-events:none;transition:.28s;z-index:120;box-shadow:var(--shadow);
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--accent)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .footer-about{grid-column:1/-1}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    width:100%;flex-direction:column;gap:.2rem;max-height:0;overflow:hidden;
+    transition:max-height .3s ease;border-top:1px solid var(--line);margin-top:.4rem;
+  }
+  .nav.open{max-height:420px;padding:.5rem 0}
+  .nav a{padding:.7rem .8rem}
+  section{padding:2.6rem 0}
+  .hero{padding:3rem 0 2.6rem}
+  .cta{padding:1.7rem}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats strong{font-size:1.15rem}
+  .card-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top"><span class="badge" aria-hidden="true">册</span>爱玩具的大成买卡册</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    <nav aria-label="主导航">
+      <ul class="nav" id="mainNav">
+        <li><a href="#start" class="active">首页</a></li>
+        <li><a href="#why">为什么用卡册</a></li>
+        <li><a href="#picks">卡册评测</a></li>
+        <li><a href="#guide">选购指南</a></li>
+        <li><a href="#care">收纳养护</a></li>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <span id="top"></span>
+
+  <!-- Hero -->
+  <section class="hero" id="start">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">卡牌收藏 · 收纳方案</span>
+        <h1>爱玩具的大成买卡册：把散落的卡牌，收进一本耐看的收藏册</h1>
+        <p>从新手第一本卡册，到成套卡牌的长期归档，这里记录大成在挑选卡册、比较材质、规划页数上的真实思路。无论你是刚入坑的收藏玩家，还是已经攒了几千张卡的老手，都能找到适合自己的卡册搭配方式。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#picks">查看卡册评测</a>
+          <a class="btn btn-ghost" href="#guide">学习选购方法</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="收藏数据速览">
+        <img src="https://images.unsplash.com/photo-1613771404784-3a5686aa2be3?auto=format&fit=crop&w=800&q=70" alt="摊开的卡册里整齐排列的收藏卡牌">
+        <div class="hero-stats">
+          <div><strong>9格</strong><span>标准卡位</span></div>
+          <div><strong>2 000+</strong><span>卡牌归档思路</span></div>
+          <div><strong>6年</strong><span>收藏与评测经验</span></div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Why -->
+  <section id="why">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Why Binder</span>
+        <h2>为什么收藏卡牌，最终都会走到“买卡册”这一步</h2>
+        <p>散装卡牌放抽屉，边角容易起毛、遗失成本高。一本结构合理的卡册，既是收纳工具，也是收藏态度的体现。</p>
+      </div>
+      <div class="why-grid">
+        <article class="why-card">
+          <div class="why-icon" aria-hidden="true">🛡️</div>
+          <h3>边角保护更稳妥</h3>
+          <p>卡袋内径与卡身尺寸匹配时，插拔顺畅又不松动，能显著减少边角白点与折痕，这一点比外观更值得优先考虑。</p>
+        </article>
+        <article class="why-card">
+          <div class="why-icon" aria-hidden="true">🔍</div>
+          <h3>查找效率翻倍</h3>
+          <p>按系列、稀有度或人物分组后，翻一遍卡册就能定位目标卡。大成习惯在色彩索引上留空，方便快速定位段落。</p>
+        </article>
+        <article class="why-card">
+          <div class="why-icon" aria-hidden="true">📈</div>
+          <h3>收藏进度可视化</h3>
+          <p>成套卡牌放在同一本收藏册里，缺哪几张一目了然。补卡时不必再把整箱卡牌倒出来核对，省时也省心。</p>
+        </article>
+        <article class="why-card">
+          <div class="why-icon" aria-hidden="true">🤝</div>
+          <h3>交换与展示更体面</h3>
+          <p>卡册适合带去线下换卡局与卡片展。翻页即展示，比一叠散卡更整洁，也更容易让对面快速理解你的收藏结构。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Picks -->
+  <section id="picks" class="section-alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Binder Picks</span>
+        <h2>大成实测的卡册清单：按用途挑，而不是按价格挑</h2>
+        <p>下面六本卡册覆盖了入门、成套归档、携带外出与高价值保护四类需求。可以用关键词搜索，也可以点标签筛选。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <span aria-hidden="true">🔎</span>
+          <label for="binderSearch" class="skip">搜索卡册</label>
+          <input id="binderSearch" type="search" placeholder="搜索：活页、9格、拉链、透明袋…" autocomplete="off">
+        </div>
+        <ul class="tag-list" id="tagList" aria-label="卡册标签筛选">
+          <li><button class="tag selected" data-tag="全部">全部</button></li>
+          <li><button class="tag" data-tag="入门">入门</button></li>
+          <li><button class="tag" data-tag="活页">活页</button></li>
+          <li><button class="tag" data-tag="外出">外出</button></li>
+          <li><button class="tag" data-tag="高价值">高价值</button></li>
+        </ul>
+      </div>
+      <p class="result-hint" id="resultHint">共 6 本卡册</p>
+
+      <div class="card-grid" id="cardGrid">
+        <article class="card" data-tags="入门 活页" data-name="软面9格便携卡册">
+          <div class="card-media">
+            <span class="chip">入门首选</span>
+            <img src="https://images.unsplash.com/photo-1542144582-1ba00456b5e3?auto=format&fit=crop&w=800&q=70" alt="软面9格便携卡册内页与卡牌的俯拍">
+          </div>
+          <div class="card-body">
+            <h3>软面9格便携卡册</h3>
+            <p>价格友好、手感轻软，9格布局能一次展示大量常用卡。大成建议把它当作“流动卡册”，专门放日常交换的重复卡，不心疼磨损。</p>
+            <div class="card-meta"><span class="mini-tag">9格</span><span class="mini-tag">20页</span><span class="mini-tag">软面</span></div>
+            <div class="card-actions">
+              <button class="like-btn" data-count="126">👍 点赞 <b>126</b></button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="活页 高价值" data-name="四孔活页硬壳卡册">
+          <div class="card-media">
+            <span class="chip">成套归档</span>
+            <img src="https://images.unsplash.com/photo-1607853202273-797f1c22a38e?auto=format&fit=crop&w=800&q=70" alt="四孔活页硬壳卡册摊开摆放着多页收藏卡">
+          </div>
+          <div class="card-body">
+            <h3>四孔活页硬壳卡册</h3>
+            <p>卡页可自由增减与调序，补齐新卡时不必整本重排。硬壳外框抗压，适合作为一整套卡牌的长期归档使用。</p>
+            <div class="card-meta"><span class="mini-tag">四孔活页</span><span class="mini-tag">可扩展</span><span class="mini-tag">硬壳</span></div>
+            <div class="card-actions">
+              <button class="like-btn" data-count="218">👍 点赞 <b>218</b></button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="外出" data-name="拉链防尘背包式卡册">
+          <div class="card-media">
+            <span class="chip">外出携带</span>
+            <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=800&q=70" alt="带拉链的收纳包中放置卡册与卡牌配件">
+          </div>
+          <div class="card-body">
+            <h3>拉链防尘背包式卡册</h3>
+            <p>整圈拉链加防尘内衬，适合带去线下聚会。深色外表不容易显脏，可同时装入卡册、卡套与记号笔等小配件。</p>
+            <div class="card-meta"><span class="mini-tag">拉链</span><span class="mini-tag">防尘</span><span class="mini-tag">便携</span></div>
+            <div class="card-actions">
+              <button class="like-btn" data-count="94">👍 点赞 <b>94</b></button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="高价值" data-name="厚实PVC卡袋保护册">
+          <div class="card-media">
+            <span class="chip">高价值保护</span>
+            <img src="https://images.unsplash.com/photo-1518893883800-45cd0954574b?auto=format&fit=crop&w=800&q=70" alt="厚实卡袋内放置高稀有度卡牌的近景">
+          </div>
+          <div class="card-body">
+            <h3>厚实PVC卡袋保护册</h3>
+            <p>卡袋壁厚、通透不反光，取放阻力适中。大成把闪卡与签名卡集中在这一本，翻看时尽量少做抽插动作。</p>
+            <div class="card-meta"><span class="mini-tag">厚卡袋</span><span class="mini-tag">防刮</span><span class="mini-tag">高清透明</span></div>
+            <div class="card-actions">
+              <button class="like-btn" data-count="163">👍 点赞 <b>163</b></button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="入门 活页" data-name="双色索引活页卡册">
+          <div class="card-media">
+            <span class="chip">查找省心</span>
+            <img src="https://images.unsplash.com/photo-1600180758890-6b94519a8ba6?auto=format&fit=crop&w=800&q=70" alt="带彩色分隔索引页的活页卡册页面">
+          </div>
+          <div class="card-body">
+            <h3>双色索引活页卡册</h3>
+            <p>内页带分段色块，配合手写标签，能在半分钟内定位某个系列。价格适中，很适合作为玩家的第二本卡册。</p>
+            <div class="card-meta"><span class="mini-tag">索引页</span><span class="mini-tag">双色分段</span><span class="mini-tag">活页</span></div>
+            <div class="card-actions">
+              <button class="like-btn" data-count="137">👍 点赞 <b>137</b></button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="外出 高价值" data-name="小尺寸单袋随身卡册">
+          <div class="card-media">
+            <span class="chip">随身一册</span>
+            <img src="https://images.unsplash.com/photo-1627637819794-3e4a6b3fb2f1?auto=format&fit=crop&w=800&q=70" alt="手掌大小的随身卡册放在桌面与几张卡牌">
+          </div>
+          <div class="card-body">
+            <h3>小尺寸单袋随身卡册</h3>
+            <p>只放最得意的几张，口袋随身携带。单袋结构不担心翻页时卡片滑出，是出门见卡友时的轻量方案。</p>
+            <div class="card-meta"><span class="mini-tag">随身</span><span class="mini-tag">单袋</span><span class="mini-tag">小尺寸</span></div>
+            <div class="card-actions">
+              <button class="like-btn" data-count="71">👍 点赞 <b>71</b></button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-note" id="emptyNote">没有匹配的卡册，换个关键词或切换标签试试。</p>
+    </div>
+  </section>
+
+  <!-- Guide -->
+  <section id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Buying Guide</span>
+        <h2>买卡册前的四步判断：别急着下单，先想清楚这四件事</h2>
+        <p>大成把这几年踩过的坑整理成一条简单路径，照着走能把大部分“买回来不好用”的情况提前排除。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>先数卡，再定页数</h3>
+          <p>把现有卡牌按系列摊开，估算总数并预留约两成空位。页数留多了会松垮，留少了三个月就得再买一本，两种都麻烦。</p>
+        </article>
+        <article class="step">
+          <h3>确定卡位规格</h3>
+          <p>常见有9格、4格与单袋三种。9格展示量大、4格便于看细节、单袋更适合厚卡与高价值卡。先确认卡牌是标准尺寸还是加厚异形。</p>
+        </article>
+        <article class="step">
+          <h3>选装订方式</h3>
+          <p>活页灵活、便于调序与扩页，但翻页多了要留意孔位磨损；固定内页更紧凑，适合已经定型的成套卡牌，翻起来也更连贯。</p>
+        </article>
+        <article class="step">
+          <h3>看袋口与封边</h3>
+          <p>袋口朝上、边缘压合整齐的卡册，插卡时不易刮伤卡面。把卡册对着光看一圈，压痕均匀、无毛边的通常更耐用。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Care split -->
+  <section id="care" class="section-alt">
+    <div class="wrap split">
+      <div>
+        <span class="kicker">Care &amp; Storage</span>
+        <h2>卡册买回去之后：让收藏册用得更久的四个习惯</h2>
+        <p>卡册本身也需要维护。大成把卡册分成“翻看用”和“存护用”两套，日常查看用软面卡册，静态保存交给硬壳活页册，既保护卡片也保护卡册。</p>
+        <ul class="check-list">
+          <li>存放环境保持干燥通风，远离窗边直晒，避免卡袋发黄变脆。</li>
+          <li>长期收纳时尽量水平放置，避免卡册竖立过久造成内页压痕。</li>
+          <li>一个月翻看一次，既检查卡片状态，也让卡袋长时间不受挤压。</li>
+          <li>外出携带加一层收纳袋，避免拉链与卡册外皮反复摩擦。</li>
+        </ul>
+        <p style="margin-top:1.2rem;font-size:.92rem">把这四条做成习惯之后，一本卡册用上三五年并不稀奇，收藏册翻起来依旧干净平整。</p>
+      </div>
+      <figure style="margin:0">
+        <img src="https://images.unsplash.com/photo-1596461404969-9ae70f2830c1?auto=format&fit=crop&w=900&q=70" alt="书桌上整齐摆放的收藏卡册与分类卡片">
+      </figure>
+    </div>
+  </section>
+
+  <!-- News timeline -->
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Notes</span>
+        <h2>收藏圈动态与大成的收册笔记</h2>
+        <p>关于卡册结构、卡牌收纳与线下交流的一些观察，持续更新。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-11-28">2026年11月28日</time>
+          <h3>成套卡牌的“补卡窗口”值得单独立一本卡册</h3>
+          <p>大成最近把补卡中的空缺页单独抽出，做了一本薄活页，订卡时不必再翻主册。这种拆册做法在小圈子里传开后，被不少玩家称作最省时间的收纳习惯。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-19">2026年10月19日</time>
+          <h3>线下换卡局增多，便携卡册需求明显上升</h3>
+          <p>周末的卡片交流活动场次增加后，拉链式与随身单袋卡册的选用率明显抬高。玩家更在意的是快速取放与防丢失，而非一味追求大容量。</p>
+        </li>
+        <li>
+          <time datetime="2026-09-08">2026年9月8日</time>
+          <h3>卡袋厚度与反光度的取舍，被重新讨论</h3>
+          <p>有收藏玩家反馈，过厚的卡袋会让整本卡册变得笨重。大成的建议是分场景使用：展示频繁的卡册选薄袋，静态保存的选厚袋。</p>
+        </li>
+        <li>
+          <time datetime="2026-08-02">2026年8月2日</time>
+          <h3>一批老玩家开始整理早期收藏卡册</h3>
+          <p>多本早期硬壳活页册重新回到桌面，翻页检查孔位、替换老化内页。对收藏册做一次年度“体检”，正成为不少玩家的固定动作。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="section-alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于买卡册，玩家最常问的几个问题</h2>
+        <p>点击问题即可展开答案，内容来自大成与身边收藏朋友的日常交流。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">新手第一本卡册，应该买活页还是固定内页？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>如果卡牌数量还在增长，或者你经常调整分类方式，活页卡册更合适，可以随时加页调序。若已完成一整套分类且不打算再动，固定内页翻起来更连贯顺手。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">卡牌放进卡册前，还需要套卡套吗？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>高价值卡牌建议先套薄卡套再入册，双重保护更安心。普通重复卡可以直接入册，但要注意卡袋内径是否贴合，太松容易滑出，太紧容易刮伤卡边。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">一本卡册装多少张比较合适？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>硬壳活页册装到八成满时最舒服，翻页不费力，也便于后续扩页。软面卡册尽量不要塞满，装太实容易在袋口留下压痕。大成通常给每本留出一到两页空位作为缓冲。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">卡册放久了会不会让卡片变弯？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>袋子过紧、卡册长期竖立或环境过于潮湿，都可能让卡片受力不均。保持干燥通风、水平存放，并定期翻看一次，大多数情况下可以避免这个问题。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">外出交换卡牌，带大卡册还是小卡册？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>带一本可交换的软面卡册，再配一本随身单袋册放重点卡，是许多玩家的组合方案。大册用于翻看与交换，小册随身收好，既方便又不容易丢卡。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section>
+    <div class="wrap">
+      <div class="cta">
+        <h2>把下一本卡册，交给更清楚的判断</h2>
+        <p>收藏不需要一次到位，但每一次翻看都值得被认真对待。挑一本顺手的卡册，把散乱的卡牌安顿好，剩下的交给时间。</p>
+        <a class="btn btn-primary" href="#picks">回到卡册清单</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <h3>爱玩具的大成买卡册</h3>
+        <p>一个专注卡牌收纳与收藏册挑选的中文专栏，分享卡册评测、选购方法与日常养护经验，帮助玩家把卡牌收得更整齐、看得更长久。</p>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <ul>
+          <li><a href="#why">为什么用卡册</a></li>
+          <li><a href="#picks">卡册评测</a></li>
+          <li><a href="#guide">选购指南</a></li>
+          <li><a href="#care">收纳养护</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>收藏参考</h3>
+        <ul>
+          <li><a href="#news">动态资讯</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#start">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 爱玩具的大成买卡册 · 卡册与收藏册选购参考</span>
+      <span>内容仅供收藏爱好者交流参考</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "爱玩具的大成买卡册",
+  "alternateName": "大成买卡册专栏",
+  "description": "卡册推荐、收藏册选购与卡牌收纳经验分享。",
+  "inLanguage": "zh-CN",
+  "url": "https://example.com/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "爱玩具的大成买卡册"
+  },
+  "about": ["卡册", "收藏册", "卡牌收纳", "卡册推荐"]
+}
+</script>
+
+<script>
+(function(){
+  'use strict';
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded', 'false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 卡册搜索 + 标签筛选 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var hint = document.getElementById('resultHint');
+  var emptyNote = document.getElementById('emptyNote');
+  var searchInput = document.getElementById('binderSearch');
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('#tagList .tag'));
+  var currentTag = '全部';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var name = (card.getAttribute('data-name') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var tagOK = (currentTag === '全部') || tags.indexOf(currentTag) !== -1;
+      var kwOK = !kw || name.indexOf(kw) !== -1 || text.indexOf(kw) !== -1;
+      var visible = tagOK && kwOK;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    hint.textContent = '共 ' + shown + ' 本卡册';
+    emptyNote.style.display = shown === 0 ? 'block' : 'none';
+  }
+
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.classList.remove('selected'); });
+      btn.classList.add('selected');
+      currentTag = btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  var searchTimer = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 120);
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+    var b = btn.querySelector('b');
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      b.textContent = liked ? base + 1 : base;
+      showToast(liked ? '已点赞这本卡册' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var faved = btn.classList.toggle('faved');
+      btn.textContent = faved ? '★ 已收藏' : '☆ 收藏';
+      showToast(faved ? '已加入我的收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.pageYOffset > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('#mainNav a'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+  if('IntersectionObserver' in window && sections.length){
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ obs.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
