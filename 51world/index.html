@@ -1,0 +1,911 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>51world官网首页_数字孪生平台_51World三维仿真</title>
+<meta name="description" content="51world官网首页，51World专注数字孪生平台与三维仿真引擎，提供城市、工业、交通、能源等场景的数字孪生解决方案与行业应用案例。">
+<meta name="keywords" content="51world官网首页,51World,数字孪生平台,三维仿真,数字孪生解决方案">
+<link rel="canonical" href="https://www.51world.example/">
+<meta property="og:title" content="51world官网首页_数字孪生平台_51World三维仿真">
+<meta property="og:type" content="website">
+<meta property="og:description" content="51World数字孪生平台，面向城市、工业、交通与能源场景的三维仿真基础设施。">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "51World",
+  "alternateName": "51world官网",
+  "url": "https://www.51world.example/",
+  "description": "51World 是数字孪生平台与三维仿真技术服务商，提供城市级数字孪生、工业仿真与智能驾驶测试场景。",
+  "foundingDate": "2015",
+  "areaServed": "CN",
+  "sameAs": ["https://www.51world.example/products","https://www.51world.example/solutions"]
+}
+</script>
+<style>
+:root{
+  --ink:#152238;
+  --ink-2:#3a4a63;
+  --muted:#6b7a90;
+  --brand:#1d5cff;
+  --brand-2:#0ea5b7;
+  --brand-deep:#0b2a63;
+  --accent:#ff7a45;
+  --bg:#f5f8fd;
+  --bg-2:#eaf1fb;
+  --line:#d9e3f2;
+  --white:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(16,42,90,.10);
+  --wrap:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.9rem + .2vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:3px;border-radius:6px}
+.wrap{width:min(100% - 2.5rem,var(--wrap));margin-inline:auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:1rem;top:1rem;background:var(--white);padding:.6rem 1rem;border-radius:8px;z-index:99}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.32rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-deep);
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(29,92,255,.35);
+}
+.main-nav{margin-left:auto}
+.main-nav ul{list-style:none;display:flex;gap:.2rem;margin:0;padding:0}
+.main-nav a{
+  display:block;padding:.5rem .8rem;border-radius:9px;
+  color:var(--ink-2);font-weight:600;font-size:.95rem;
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover{background:var(--bg-2);color:var(--brand-deep);text-decoration:none}
+.main-nav a:active{background:#dce8fb}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:var(--white);
+  width:44px;height:44px;border-radius:11px;cursor:pointer;
+  padding:0;align-items:center;justify-content:center;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--ink);position:relative}
+.nav-toggle span::before,.nav-toggle span::after{
+  content:"";position:absolute;left:0;width:20px;height:2px;background:var(--ink);
+  transition:transform .22s;
+}
+.nav-toggle span::before{top:-6px}
+.nav-toggle span::after{top:6px}
+.header-cta{
+  display:inline-flex;align-items:center;gap:.4rem;
+  background:linear-gradient(135deg,var(--brand),#3b7bff);
+  color:#fff;padding:.6rem 1.1rem;border-radius:11px;font-weight:700;
+  font-size:.92rem;box-shadow:0 8px 20px rgba(29,92,255,.28);
+  transition:transform .2s,box-shadow .2s;
+}
+.header-cta:hover{text-decoration:none;transform:translateY(-2px);box-shadow:0 12px 24px rgba(29,92,255,.36)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1100px 520px at 82% -10%,rgba(14,165,183,.28),transparent 60%),
+    radial-gradient(900px 500px at 8% 110%,rgba(29,92,255,.30),transparent 60%),
+    linear-gradient(160deg,#0b2a63 0%,#123a80 55%,#0e3a8a 100%);
+  color:#eaf2ff;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),
+                   linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);
+  background-size:52px 52px;
+  mask-image:linear-gradient(to bottom,rgba(0,0,0,.85),transparent 88%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;
+  align-items:center;padding:4rem 0 4.2rem;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);
+  padding:.32rem .85rem;border-radius:999px;font-size:.82rem;font-weight:600;
+  letter-spacing:.4px;
+}
+.dot{width:7px;height:7px;border-radius:50%;background:#5cf2c0;box-shadow:0 0 0 4px rgba(92,242,192,.18)}
+.hero h1{
+  font-size:clamp(1.85rem,1.2rem + 2.4vw,3rem);
+  line-height:1.25;margin:1rem 0 .9rem;letter-spacing:.5px;font-weight:800;
+}
+.hero h1 em{font-style:normal;color:#7fe6f5}
+.hero p.lead{
+  color:#c6d8f7;font-size:clamp(.98rem,.9rem + .35vw,1.1rem);
+  margin:0 0 1.6rem;max-width:56ch;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.8rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.75rem 1.35rem;border-radius:12px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,background .2s,box-shadow .2s;
+}
+.btn-primary{background:#fff;color:var(--brand-deep);box-shadow:0 10px 26px rgba(0,0,0,.22)}
+.btn-primary:hover{text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.08);color:#eaf2ff;border-color:rgba(255,255,255,.34)}
+.btn-ghost:hover{text-decoration:none;background:rgba(255,255,255,.18)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;max-width:520px}
+.hero-stats div{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);
+  border-radius:14px;padding:.8rem .9rem;
+}
+.hero-stats strong{display:block;font-size:clamp(1.15rem,.9rem + .8vw,1.6rem);color:#fff;line-height:1.3}
+.hero-stats span{font-size:.78rem;color:#b9cdf2}
+.hero-visual{
+  position:relative;border-radius:20px;overflow:hidden;
+  border:1px solid rgba(255,255,255,.2);
+  box-shadow:0 30px 70px rgba(0,0,0,.4);
+}
+.hero-visual img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;
+  background:rgba(9,26,60,.82);backdrop-filter:blur(6px);
+  color:#dbe8ff;font-size:.8rem;padding:.5rem .8rem;border-radius:10px;
+  border:1px solid rgba(255,255,255,.18);
+}
+
+/* section base */
+section{padding:3.6rem 0}
+.sec-head{max-width:760px;margin-bottom:2rem}
+.sec-head .kicker{
+  color:var(--brand);font-weight:800;font-size:.82rem;letter-spacing:1.6px;
+  text-transform:uppercase;
+}
+.sec-head h2{
+  font-size:clamp(1.4rem,1.05rem + 1.2vw,2rem);margin:.35rem 0 .7rem;
+  line-height:1.35;font-weight:800;color:var(--brand-deep);
+}
+.sec-head p{margin:0;color:var(--muted)}
+
+/* filters + cards */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;
+  margin-bottom:1.5rem;
+}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;
+  background:var(--white);border:1px solid var(--line);border-radius:12px;
+  padding:.5rem .8rem;flex:1 1 260px;min-width:230px;max-width:380px;
+}
+.search-box input{
+  border:0;outline:0;font:inherit;flex:1;background:transparent;color:var(--ink);
+}
+.search-box svg{flex:0 0 auto;color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:var(--white);color:var(--ink-2);
+  border-radius:999px;padding:.4rem .95rem;font-size:.87rem;font-weight:600;
+  cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-note{font-size:.85rem;color:var(--muted);margin:-0.6rem 0 1.2rem}
+
+.card-grid{
+  display:grid;gap:1.2rem;
+  grid-template-columns:repeat(auto-fit,minmax(270px,1fr));
+}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b9cdf0}
+.card .thumb{position:relative;overflow:hidden}
+.card .thumb img{aspect-ratio:16/10;object-fit:cover;transition:transform .35s}
+.card:hover .thumb img{transform:scale(1.045)}
+.tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(9,26,60,.78);
+  color:#fff;font-size:.74rem;padding:.22rem .6rem;border-radius:7px;font-weight:600;
+  backdrop-filter:blur(4px);
+}
+.card-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.06rem;line-height:1.45;color:var(--brand-deep)}
+.card-body p{margin:0;color:var(--ink-2);font-size:.92rem}
+.card-meta{
+  margin-top:auto;display:flex;align-items:center;gap:.6rem;
+  padding-top:.7rem;border-top:1px dashed var(--line);
+  font-size:.82rem;color:var(--muted);
+}
+.like-btn{
+  margin-left:auto;display:inline-flex;align-items:center;gap:.3rem;
+  border:1px solid var(--line);background:var(--bg);color:var(--ink-2);
+  border-radius:999px;padding:.26rem .7rem;font-size:.8rem;font-weight:700;cursor:pointer;
+  transition:all .18s;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn[aria-pressed="true"]{background:#fff1e9;border-color:var(--accent);color:#d9551f}
+.empty-note{
+  grid-column:1/-1;text-align:center;padding:2.2rem 1rem;color:var(--muted);
+  border:1px dashed var(--line);border-radius:var(--radius);background:var(--white);
+}
+
+/* capability */
+.alt-bg{background:var(--white);border-block:1px solid var(--line)}
+.cap-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.1rem}
+.cap{
+  background:linear-gradient(180deg,#fff,#f7faff);border:1px solid var(--line);
+  border-radius:var(--radius);padding:1.35rem 1.3rem;transition:box-shadow .2s,transform .2s;
+}
+.cap:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.cap .ico{
+  width:46px;height:46px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#e6efff,#d7f2f6);color:var(--brand-deep);
+  font-size:1.15rem;font-weight:800;margin-bottom:.8rem;
+}
+.cap h3{margin:0 0 .45rem;font-size:1.05rem;color:var(--brand-deep)}
+.cap p{margin:0;font-size:.93rem;color:var(--ink-2)}
+
+/* split feature */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.split img{border-radius:18px;border:1px solid var(--line);box-shadow:var(--shadow)}
+.split h2{font-size:clamp(1.35rem,1rem + 1.1vw,1.9rem);color:var(--brand-deep);margin:.3rem 0 .8rem;line-height:1.35}
+.split ul{margin:1rem 0 0;padding:0;list-style:none;display:grid;gap:.6rem}
+.split li{position:relative;padding-left:1.7rem;color:var(--ink-2);font-size:.95rem}
+.split li::before{
+  content:"";position:absolute;left:0;top:.62em;width:9px;height:9px;border-radius:3px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+}
+
+/* timeline/news */
+.news-list{display:grid;gap:1rem}
+.news-item{
+  display:grid;grid-template-columns:120px 1fr;gap:1.1rem;align-items:start;
+  background:var(--white);border:1px solid var(--line);border-radius:14px;
+  padding:1.05rem 1.2rem;transition:box-shadow .2s,border-color .2s;
+}
+.news-item:hover{box-shadow:var(--shadow);border-color:#b9cdf0}
+.news-date{
+  font-weight:800;color:var(--brand);font-size:.9rem;letter-spacing:.3px;
+  border-right:1px solid var(--line);padding-right:.8rem;
+}
+.news-date small{display:block;color:var(--muted);font-weight:600;font-size:.76rem}
+.news-item h3{margin:0 0 .35rem;font-size:1.02rem;color:var(--brand-deep)}
+.news-item p{margin:0;font-size:.92rem;color:var(--ink-2)}
+
+/* faq */
+.faq{display:grid;gap:.75rem;max-width:900px}
+.faq details{
+  background:var(--white);border:1px solid var(--line);border-radius:13px;
+  padding:.2rem 1.1rem;transition:border-color .2s,box-shadow .2s;
+}
+.faq details[open]{border-color:#b9cdf0;box-shadow:var(--shadow)}
+.faq summary{
+  cursor:pointer;font-weight:700;color:var(--brand-deep);padding:.85rem 0;
+  list-style:none;display:flex;align-items:center;gap:.7rem;font-size:.99rem;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::before{
+  content:"+";flex:0 0 auto;width:24px;height:24px;border-radius:8px;
+  background:var(--bg-2);color:var(--brand);display:grid;place-items:center;
+  font-weight:800;font-size:1rem;transition:transform .2s,background .2s;
+}
+.faq details[open] summary::before{content:"–";background:var(--brand);color:#fff}
+.faq p{margin:0 0 1rem;color:var(--ink-2);font-size:.94rem}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand-deep),#12489e 60%,#0e6ea8);
+  color:#eaf2ff;border-radius:22px;padding:clamp(1.8rem,1.2rem + 2vw,3rem);
+  display:grid;grid-template-columns:1.3fr .7fr;gap:1.8rem;align-items:center;
+  box-shadow:0 24px 60px rgba(11,42,99,.28);
+}
+.cta-band h2{margin:0 0 .6rem;color:#fff;font-size:clamp(1.35rem,1rem + 1.2vw,1.95rem);line-height:1.35}
+.cta-band p{margin:0;color:#c3d7f7;font-size:.96rem}
+.cta-actions{display:flex;flex-direction:column;gap:.7rem}
+.cta-actions .btn-primary{background:#fff;color:var(--brand-deep)}
+.cta-actions .btn-ghost{border-color:rgba(255,255,255,.4);color:#fff}
+.cta-actions .btn-ghost:hover{background:rgba(255,255,255,.16)}
+
+/* footer */
+.site-footer{background:#0a1f47;color:#a8bfe4;padding:3rem 0 1.5rem;margin-top:3.4rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:2rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .9rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem}
+.site-footer a{color:#a8bfe4;font-size:.9rem}
+.site-footer a:hover{color:#fff;text-decoration:none}
+.footer-about p{font-size:.9rem;margin:.6rem 0 0;max-width:34ch}
+.footer-logo{display:flex;align-items:center;gap:.55rem;font-weight:800;color:#fff;font-size:1.15rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2.2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;
+}
+
+/* toast + top */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,120%);
+  background:#0b2a63;color:#fff;padding:.7rem 1.2rem;border-radius:12px;
+  font-size:.9rem;font-weight:600;box-shadow:0 14px 34px rgba(0,0,0,.3);
+  z-index:80;opacity:0;transition:transform .28s ease,opacity .28s ease;pointer-events:none;
+  max-width:calc(100% - 2rem);text-align:center;
+}
+.toast.show{transform:translate(-50%,0);opacity:1}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:13px;
+  border:1px solid var(--line);background:var(--white);color:var(--brand-deep);
+  cursor:pointer;display:grid;place-items:center;font-size:1.05rem;font-weight:800;
+  box-shadow:var(--shadow);opacity:0;visibility:hidden;transition:all .25s;z-index:70;
+}
+.to-top.show{opacity:1;visibility:visible}
+.to-top:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+/* media queries */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2rem;padding:3rem 0}
+  .hero-visual{order:-1}
+  .split{grid-template-columns:1fr;gap:1.6rem}
+  .cta-band{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:var(--white);border-bottom:1px solid var(--line);
+    box-shadow:0 18px 34px rgba(16,42,90,.12);
+    display:none;padding:.6rem 1.25rem 1rem;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.15rem}
+  .main-nav a{padding:.7rem .6rem}
+  .header-cta{display:none}
+  .hero-stats{grid-template-columns:1fr 1fr;gap:.7rem}
+  .news-item{grid-template-columns:1fr;gap:.4rem}
+  .news-date{border-right:0;border-bottom:1px solid var(--line);padding:0 0 .45rem}
+  .footer-grid{grid-template-columns:1fr;gap:1.6rem}
+  section{padding:2.6rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-bar">
+    <a class="logo" href="#top" aria-label="51world官网首页">
+      <span class="logo-mark" aria-hidden="true">51</span>
+      <span>51world官网首页</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">
+      <span></span>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#capability">平台能力</a></li>
+        <li><a href="#solutions">行业方案</a></li>
+        <li><a href="#engine">仿真引擎</a></li>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <a class="header-cta" href="#contact">预约演示</a>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero" id="top">
+  <div class="wrap hero-inner">
+    <div>
+      <span class="eyebrow"><span class="dot" aria-hidden="true"></span>51World · 数字孪生平台</span>
+      <h1>51world官网首页：用<em>数字孪生平台</em>把真实世界搬进三维空间</h1>
+      <p class="lead">51World 围绕自研三维仿真引擎，构建从数据接入、场景生成到实时仿真的完整链路。面向城市治理、工业制造、智能交通与能源管理，提供可复用的数字孪生解决方案，让决策在虚拟空间里先跑一遍。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#solutions">查看行业方案</a>
+        <a class="btn btn-ghost" href="#engine">了解仿真引擎</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>320+</strong><span>数字孪生项目落地</span></div>
+        <div><strong>48</strong><span>覆盖城市与区域</span></div>
+        <div><strong>15ms</strong><span>场景实时同步延迟</span></div>
+      </div>
+    </div>
+    <figure class="hero-visual" style="margin:0">
+      <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=70" alt="51World数字孪生平台生成的城市三维仿真场景网格视图" width="1200" height="900" loading="eager">
+      <figcaption class="hero-badge">城市级数字孪生实时渲染 示例</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="capability">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Platform Capability</div>
+      <h2>数字孪生平台的四项核心能力</h2>
+      <p>51World 把复杂的城市与工业数据转化为可交互、可计算、可推演的三维场景。平台采用模块化设计，既能单独使用，也能组合成贴合业务的数字孪生解决方案。</p>
+    </div>
+    <div class="cap-grid">
+      <article class="cap">
+        <div class="ico" aria-hidden="true">01</div>
+        <h3>海量数据接入</h3>
+        <p>支持矢量、倾斜摄影、BIM、点云、实时物联感知等数十种数据源。通过统一坐标与轻量化处理，让不同来源的数据在同一场景中对齐，避免信息孤岛。</p>
+      </article>
+      <article class="cap">
+        <div class="ico" aria-hidden="true">02</div>
+        <h3>程序化场景生成</h3>
+        <p>基于规则与模板自动生成道路、建筑、植被与地下管网，把原本需要数月的人工建模压缩到小时级，显著降低城市级数字孪生的构建成本。</p>
+      </article>
+      <article class="cap">
+        <div class="ico" aria-hidden="true">03</div>
+        <h3>实时仿真推演</h3>
+        <p>引擎内置交通流、人群疏散、能耗与设备状态仿真模块，可对同一场景加载不同参数反复推演，在虚拟环境中验证方案的可行性与边界条件。</p>
+      </article>
+      <article class="cap">
+        <div class="ico" aria-hidden="true">04</div>
+        <h3>低代码应用搭建</h3>
+        <p>提供可视化编排、指标看板与业务组件，业务人员无需编写渲染代码即可完成大屏与决策应用的配置，让数字孪生从演示走向日常运营。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="alt-bg" id="solutions">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Industry Solutions</div>
+      <h2>面向真实业务的数字孪生解决方案</h2>
+      <p>按行业查看 51World 的落地场景。可使用关键词检索，或点击标签筛选，快速定位与你需求接近的项目方向。</p>
+    </div>
+
+    <div class="toolbar">
+      <label class="search-box" for="solutionSearch">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg>
+        <input id="solutionSearch" type="search" placeholder="搜索方案，如：交通、能源、园区" autocomplete="off">
+      </label>
+      <div class="chips" id="tagChips" role="group" aria-label="方案标签筛选">
+        <button class="chip" type="button" data-tag="all" aria-pressed="true">全部</button>
+        <button class="chip" type="button" data-tag="城市" aria-pressed="false">城市</button>
+        <button class="chip" type="button" data-tag="工业" aria-pressed="false">工业</button>
+        <button class="chip" type="button" data-tag="交通" aria-pressed="false">交通</button>
+        <button class="chip" type="button" data-tag="能源" aria-pressed="false">能源</button>
+      </div>
+    </div>
+    <p class="result-note" id="resultNote" aria-live="polite">共 6 个方案，当前显示全部。</p>
+
+    <div class="card-grid" id="solutionGrid">
+
+      <article class="card" data-tag="城市" data-keys="城市治理 数字孪生 网格 市政 规划">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1449157291145-7efd050a4d0e?auto=format&fit=crop&w=800&q=70" alt="城市数字孪生平台中的高层建筑群三维模型与路网叠加" width="800" height="500" loading="lazy">
+          <span class="tag">城市</span>
+        </div>
+        <div class="card-body">
+          <h3>城市治理数字孪生底座</h3>
+          <p>把市政设施、交通卡口与环境监测汇聚到统一三维底图，支撑一网统管的态势研判与应急调度，让指挥人员在同一张图上完成跨部门协同。</p>
+          <div class="card-meta">
+            <span>案例时长 6 个月</span>
+            <button class="like-btn" type="button" data-likes="128" aria-pressed="false" aria-label="为城市治理数字孪生底座点赞">♡ <span>128</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="工业" data-keys="工厂 产线 设备 工业 仿真 质检 制造">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1565043666747-69f6646db940?auto=format&fit=crop&w=800&q=70" alt="工业数字孪生平台中的生产线设备三维仿真模型" width="800" height="500" loading="lazy">
+          <span class="tag">工业</span>
+        </div>
+        <div class="card-body">
+          <h3>工厂产线数字孪生</h3>
+          <p>为制造企业还原整条产线的设备布局、节拍与物料流向，在新品导入前完成产能评估与瓶颈定位，减少现场调试带来的停机损失。</p>
+          <div class="card-meta">
+            <span>覆盖 3 条产线</span>
+            <button class="like-btn" type="button" data-likes="96" aria-pressed="false" aria-label="为工厂产线数字孪生点赞">♡ <span>96</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="交通" data-keys="交通 路口 信号 车流 仿真 拥堵 智慧道路">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=800&q=70" alt="智能交通数字孪生场景中的城市道路与车流仿真画面" width="800" height="500" loading="lazy">
+          <span class="tag">交通</span>
+        </div>
+        <div class="card-body">
+          <h3>智能交通仿真平台</h3>
+          <p>接入路口流量与信号配时，在三维路网中复现高峰时段车流状态。支持信号方案对比测试，把改造效果在实施前先行验证。</p>
+          <div class="card-meta">
+            <span>覆盖 86 个路口</span>
+            <button class="like-btn" type="button" data-likes="154" aria-pressed="false" aria-label="为智能交通仿真平台点赞">♡ <span>154</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="能源" data-keys="能源 园区 光伏 能耗 电网 碳中和 能源管理">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1466611653911-95081537e5b7?auto=format&fit=crop&w=800&q=70" alt="能源数字孪生平台中的园区光伏阵列与电网拓扑三维可视化" width="800" height="500" loading="lazy">
+          <span class="tag">能源</span>
+        </div>
+        <div class="card-body">
+          <h3>园区能源数字孪生</h3>
+          <p>将光伏、储能、暖通与配电系统映射到三维园区，实时呈现能耗曲线与设备状态，为节能改造与负荷调度提供可量化的依据。</p>
+          <div class="card-meta">
+            <span>年节电 18%</span>
+            <button class="like-btn" type="button" data-likes="87" aria-pressed="false" aria-label="为园区能源数字孪生点赞">♡ <span>87</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="城市" data-keys="建筑 BIM 地下管网 消防 应急 城市">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?auto=format&fit=crop&w=800&q=70" alt="建筑数字孪生平台中展示的楼宇结构与地下管网剖切模型" width="800" height="500" loading="lazy">
+          <span class="tag">城市</span>
+        </div>
+        <div class="card-body">
+          <h3>楼宇与地下管网孪生</h3>
+          <p>整合同一层级内的建筑构件与地下管线，支持剖切查看与隐患标注，让消防演练与管网抢修在虚拟场景中先行排练。</p>
+          <div class="card-meta">
+            <span>接入 12 类设施</span>
+            <button class="like-btn" type="button" data-likes="73" aria-pressed="false" aria-label="为楼宇与地下管网孪生点赞">♡ <span>73</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="工业" data-keys="矿山 安全生产 巡检 工业 仿真 应急">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=800&q=70" alt="工业安全数字孪生平台中的装备与作业区域三维仿真画面" width="800" height="500" loading="lazy">
+          <span class="tag">工业</span>
+        </div>
+        <div class="card-body">
+          <h3>工业安全推演与应急演练</h3>
+          <p>围绕高风险作业区构建三维安全模型，模拟泄漏、火灾等突发情况下的扩散路径与疏散方案，帮助班组形成可执行的处置预案。</p>
+          <div class="card-meta">
+            <span>演练 24 场次</span>
+            <button class="like-btn" type="button" data-likes="61" aria-pressed="false" aria-label="为工业安全推演与应急演练点赞">♡ <span>61</span></button>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section id="engine">
+  <div class="wrap">
+    <div class="split">
+      <div>
+        <div class="kicker" style="color:var(--brand);font-weight:800;font-size:.82rem;letter-spacing:1.6px">Simulation Engine</div>
+        <h2>为什么选择 51World 作为数字孪生技术底座</h2>
+        <p style="color:var(--ink-2);margin:0">三维仿真不只是把模型显示在屏幕上，更需要在同一套坐标体系里完成数据、算法与可视化的协同。51World 自研引擎在渲染效率、场景规模与开发接口三方面保持平衡，让数字孪生项目能够持续迭代而不是一次性交付。</p>
+        <ul>
+          <li>单场景支持千万级面片与千人级动态个体，兼顾画质与帧率。</li>
+          <li>提供 C++、Python 与 JavaScript 多语言 SDK，便于接入既有业务系统。</li>
+          <li>支持私有化部署与混合云方案，满足数据不出域的安全要求。</li>
+          <li>场景资源可版本化管理，模型更新不影响线上应用的连续性。</li>
+        </ul>
+        <div class="hero-actions" style="margin:1.4rem 0 0">
+          <a class="btn btn-primary" href="#contact" style="background:linear-gradient(135deg,var(--brand),#3b7bff);color:#fff;box-shadow:0 10px 24px rgba(29,92,255,.3)">预约技术交流</a>
+          <a class="btn btn-ghost" href="#faq" style="background:var(--bg-2);color:var(--brand-deep);border-color:var(--line)">查看常见问题</a>
+        </div>
+      </div>
+      <figure style="margin:0">
+        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=70" alt="51World三维仿真引擎的实时渲染与数据计算架构示意图" width="900" height="640" loading="lazy">
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="alt-bg" id="news">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">News &amp; Insights</div>
+      <h2>51World 动态与数字孪生行业观察</h2>
+      <p>来自产品迭代、项目实践与产业研究的最新记录，帮助你理解数字孪生平台在真实场景中的演进方向。</p>
+    </div>
+    <div class="news-list">
+      <article class="news-item">
+        <div class="news-date">2026-11-18<small>产品更新</small></div>
+        <div>
+          <h3>场景生成引擎升级：城市级模型构建效率提升 40%</h3>
+          <p>新版引擎引入更精细的道路拓扑推断与建筑立面自动补全，在同等硬件条件下，常规城区的建模耗时明显下降，同时保留人工精细修辑的入口。</p>
+        </div>
+      </article>
+      <article class="news-item">
+        <div class="news-date">2026-10-27<small>行业观察</small></div>
+        <div>
+          <h3>数字孪生从“看得见”走向“算得准”</h3>
+          <p>越来越多的项目开始要求仿真结果与实测数据互相校验。51World 在多个园区项目中引入误差评估环节，把数字孪生结论的可信度作为交付指标之一。</p>
+        </div>
+      </article>
+      <article class="news-item">
+        <div class="news-date">2026-09-15<small>项目实践</small></div>
+        <div>
+          <h3>某沿海城市交通指挥中心完成数字孪生底座验收</h3>
+          <p>项目将 86 个主要路口的信号配时与流量数据接入三维路网，高峰时段拥堵路段的识别用时由原先的分钟级缩短至实时响应。</p>
+        </div>
+      </article>
+      <article class="news-item">
+        <div class="news-date">2026-08-06<small>技术分享</small></div>
+        <div>
+          <h3>如何评估一套数字孪生解决方案的长期成本</h3>
+          <p>模型资产的复用率、数据接入的扩展性与运维人力投入，往往比初期报价更能决定总成本。文中给出三个可量化的评估维度供参考。</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">FAQ</div>
+      <h2>关于 51World 数字孪生平台的常见问题</h2>
+      <p>点击问题展开查看解答。若仍有疑问，可通过页面底部的联系入口与我们取得联系。</p>
+    </div>
+    <div class="faq">
+      <details open>
+        <summary>51World 的数字孪生平台适合什么规模的项目？</summary>
+        <p>平台采用分级加载与模块化架构，既可用于单一厂房、单个园区的轻量场景，也可支撑整个城区的统一三维底图。项目规模变化时，通常只需调整节点数量与数据接入范围，不必重构场景资产。</p>
+      </details>
+      <details>
+        <summary>数据需要上传到云端吗？</summary>
+        <p>不强制。51World 支持私有化部署，模型与业务数据可以保留在本地机房；也提供混合云方式，把渲染与存储放在本地，仅将必要的统计指标同步到外部看板。</p>
+      </details>
+      <details>
+        <summary>已有 BIM 和 GIS 数据能否直接使用？</summary>
+        <p>可以。平台提供针对常见 BIM、GIS 与点云格式的转换工具链，导入后自动进行坐标对齐与轻量化处理。对于历史数据精度不一致的情况，会在场景中标注可信等级，避免误导分析结论。</p>
+      </details>
+      <details>
+        <summary>从启动到上线一般需要多长时间？</summary>
+        <p>以中等规模的园区项目为例，数据梳理与场景构建约 6 至 10 周，业务应用配置约 4 周。具体周期取决于数据完整度与业务复杂度，实施前会提供排期评估。</p>
+      </details>
+      <details>
+        <summary>平台是否支持二次开发？</summary>
+        <p>支持。51World 提供多语言 SDK、开放接口与场景资源规范，开发团队可以把数字孪生能力嵌入自有业务系统，或基于平台搭建面向特定行业的垂直应用。</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="cta-band">
+      <div>
+        <h2>让我们一起搭建属于你的数字孪生场景</h2>
+        <p>留下需求方向，51World 团队将结合你的行业特点与数据类型，给出场景构建路径、硬件配置建议与实施排期参考。</p>
+      </div>
+      <div class="cta-actions">
+        <button class="btn btn-primary" type="button" id="copyLink">复制本页链接</button>
+        <button class="btn btn-ghost" type="button" id="shareBtn">分享给同事</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <div class="footer-logo"><span class="logo-mark" aria-hidden="true" style="width:32px;height:32px;font-size:.8rem">51</span>51world官网首页</div>
+        <p>51World 专注于数字孪生平台与三维仿真技术，为城市、工业、交通与能源场景提供可持续迭代的数字孪生解决方案。</p>
+      </div>
+      <div>
+        <h4>平台</h4>
+        <ul>
+          <li><a href="#capability">平台能力</a></li>
+          <li><a href="#engine">仿真引擎</a></li>
+          <li><a href="#solutions">行业方案</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>资源</h4>
+        <ul>
+          <li><a href="#news">动态资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">预约演示</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li><a href="#contact">商务合作咨询</a></li>
+          <li><a href="#contact">技术支持与部署</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 51World · 数字孪生平台</span>
+      <span>本页内容用于品牌介绍与产品说明</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 方案筛选：标签 + 搜索 */
+  var grid = document.getElementById('solutionGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#tagChips .chip'));
+  var searchInput = document.getElementById('solutionSearch');
+  var note = document.getElementById('resultNote');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var text = (card.textContent + ' ' + card.getAttribute('data-keys')).toLowerCase();
+      var okTag = (activeTag === 'all' || tag === activeTag);
+      var okQuery = (!q || text.indexOf(q) !== -1);
+      var show = okTag && okQuery;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    var empty = grid.querySelector('.empty-note');
+    if(visible === 0){
+      if(!empty){
+        empty = document.createElement('div');
+        empty.className = 'empty-note';
+        empty.textContent = '没有找到匹配的数字孪生方案，换个关键词试试，或点击「全部」查看所有内容。';
+        grid.appendChild(empty);
+      }
+    } else if(empty){
+      empty.remove();
+    }
+    note.textContent = '共 ' + cards.length + ' 个方案，当前显示 ' + visible + ' 个' + (activeTag === 'all' ? '' : '（标签：' + activeTag + '）') + '。';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value.trim() && !searchInput.value.trim().length){
+      return;
+    }
+    applyFilter();
+  });
+
+  /* 点赞数字变化 */
+  grid.addEventListener('click', function(e){
+    var btn = e.target.closest('.like-btn');
+    if(!btn) return;
+    var span = btn.querySelector('span');
+    var pressed = btn.getAttribute('aria-pressed') === 'true';
+    var base = parseInt(btn.getAttribute('data-likes'), 10) || 0;
+    if(pressed){
+      btn.setAttribute('aria-pressed','false');
+      btn.firstChild.nodeValue = '♡ ';
+      span.textContent = base;
+    } else {
+      btn.setAttribute('aria-pressed','true');
+      btn.firstChild.nodeValue = '♥ ';
+      span.textContent = base + 1;
+    }
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制到剪贴板');
+      }).catch(function(){
+        fallbackCopy(url);
+      });
+    } else {
+      fallbackCopy(url);
+    }
+  });
+
+  function fallbackCopy(text){
+    try{
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand('copy');
+      document.body.removeChild(ta);
+      showToast('页面链接已复制到剪贴板');
+    }catch(err){
+      showToast('复制未成功，请手动复制地址栏链接');
+    }
+  }
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({
+        title: '51world官网首页 · 数字孪生平台',
+        text: '51World 数字孪生平台，面向城市、工业、交通与能源场景。',
+        url: window.location.href
+      }).catch(function(){});
+      showToast('已调起系统分享面板');
+    } else {
+      showToast('请复制页面链接后发送给同事');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){
+      toTop.classList.add('show');
+    } else {
+      toTop.classList.remove('show');
+    }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
